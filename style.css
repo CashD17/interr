@@ -1,0 +1,153 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(100deg, rgb(61, 61, 61), rgb(49, 49, 49));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: white;
+}
+
+.box {
+    height: 500px;
+    width: 480px;
+    background: linear-gradient(100deg, rgb(105, 105, 105), rgb(63, 63, 63) );
+    box-shadow: 1px 1px 50px 2px black;
+    border-radius: 20px;
+    padding: 35px;
+
+}
+
+.how {
+    margin-top: 30px;
+}
+
+.pls {
+    margin-top: 30px;
+}
+
+.numbers {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+}
+
+
+.btn1 {
+    margin-top: 10px;
+    height: 60px;
+    width: 60px;
+    background-color: grey;
+    border-radius: 100%;
+    color: white;
+    border: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    transition: 0.2s;
+    margin-right: 18px;
+}
+
+.btn2 {
+    margin-top: 10px;
+    height: 60px;
+    width: 60px;
+    background-color: grey;
+    border-radius: 100%;
+    color: white;
+    border: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    transition: 0.2s;
+    margin-right: 18px;
+}
+
+.btn3 {
+    margin-top: 10px;
+    height: 60px;
+    width: 60px;
+    background-color: grey;
+    border-radius: 100%;
+    color: white;
+    border: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    transition: 0.2s;
+    margin-right: 18px;
+}
+
+.btn4 {
+    margin-top: 10px;
+    height: 60px;
+    width: 60px;
+    background-color: grey;
+    border-radius: 100%;
+    color: white;
+    border: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    transition: 0.2s;
+    margin-right: 18px;
+}
+
+.btn5 {
+    margin-top: 10px;
+    height: 60px;
+    width: 60px;
+    background-color: grey;
+    border-radius: 100%;
+    color: white;
+    border: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    transition: 0.2s;
+    margin-right: 18px;
+}
+
+
+.btn1:hover, .btn2:hover, .btn3:hover, .btn4:hover, .btn5:hover {
+    background-color: rgb(59, 59, 59);
+}
+
+.btn0 {
+    margin-top: 45px;
+    height: 60px;
+    width: 410px;
+    background-color: rgb(211, 130, 25);
+    border-radius: 8px;
+    color: white;
+    border: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    transition: 0.2s;
+}
+
+.btn0:hover {
+    background-color: rgb(163, 90, 0);
+}
+
+.d1 {
+    display: none;
+}
+
+.back {
+    margin-top: 45px;
+    height: 60px;
+    width: 200px;
+    background-color: rgb(211, 130, 25);
+    border-radius: 8px;
+    color: white;
+    border: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 19px;
+    transition: 0.2s;
+}
+
+.back:hover {
+    background-color: rgb(163, 90, 0);
+}
